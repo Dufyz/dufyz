@@ -8,11 +8,6 @@ I work on the payments team of a B2B e-commerce company, maintaining dozens of p
 
 Go · PostgreSQL · TypeScript · Node.js/NestJS · Kafka · AWS · Docker · Git
 
-## Projects
-
-- **[scd-server](https://github.com/Dufyz/scd-server)**: real-time chat built as a distributed system. Go API, Kafka event bus, Python WebSocket server and an AI worker, deployed on AWS with Terraform and GitHub Actions.
-- **[microservice-challenge](https://github.com/Dufyz/microservice-challenge)**: Order and Inventory services in Node.js/TypeScript communicating asynchronously through Kafka, with PostgreSQL and tests.
-
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/schmidt-iago-thomaz/)
+[LinkedIn](https://www.linkedin.com/in/schmidt-iago-thomaz/) · [guilhermeiagothomaz@hotmail.com](mailto:guilhermeiagothomaz@hotmail.com)
